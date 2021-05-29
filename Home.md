@@ -1,1 +1,1 @@
-Welcome to the bioinfo-test9 wiki!
+Testy z Podstaw Bioinformatyki
